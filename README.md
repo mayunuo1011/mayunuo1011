@@ -21,4 +21,5 @@ max-width:700px;
 🐾 Have a corgi<br>
         
 </div>
+<img src="微信图片_20260203003502.jpg" width="180" align="right" style="margin-left:20px; border-radius:12px;">
 
