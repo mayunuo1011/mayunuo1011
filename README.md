@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1>
+  Hiiii, I'm Yunuo🐴
+</h1>
 
-<!--
-**mayunuo1011/mayunuo1011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
+<span style="color:#a8e6cf">A personal space for thinking, writing, and learning </span><br>
 
-Here are some ideas to get you started:
+<br> 
+<div style="
+background-color:#f3f4f6;
+padding:16px;
+border-radius:8px;
+color:#444;
+line-height:1.6;
+max-width:700px;
+">
+🎓 MSc.Digital Sociology @ UoE · Bachelor of Management @ BUAA<br>
+📝 I'm currently learning Python and R <br>
+🌱 Slowly working towards becoming a data analyst！<br>
+🥞 Games · Tennis · Anime · Baking ☆~<br>
+🐾 Have a corgi<br>
+        
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
