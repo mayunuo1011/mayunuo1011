@@ -16,7 +16,7 @@ max-width:700px;
 ">
 🎓 MSc.Digital Sociology @ UoE · Bachelor of Management @ BUAA<br>
 📝 I'm currently learning Python and R <br>
-🌱 Slowly working towards becoming a data analyst！<br>
+🌱 Slowly working towards becoming a social researcher / analyst！<br>
 🥞 Games · Tennis · Anime · Baking ☆~<br>
 🐾 Have a corgi<br>
         
